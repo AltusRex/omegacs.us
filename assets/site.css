@@ -358,3 +358,15 @@ footer abbr { text-decoration: none; }
 .skip { position: absolute; left: 12px; top: -60px; z-index: 20; padding: 10px 14px; border-radius: 6px; background: var(--pz-fill); color: var(--pz-on-fill); font: 600 .875rem/1 var(--body); text-decoration: none; transition: top .15s; }
 .skip:focus { top: 12px; }
 main:focus { outline: none; }
+
+/* /links/ - the AltusRex profile list. Not in the nav; reached from search and the sitemap. */
+.profile-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; padding-block: 36px 24px; }
+.profile-group h2 { font: 500 .75rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--pz-ember); margin: 18px 0 10px; }
+.profile-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.profile-group a { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; align-items: baseline; padding: 12px 16px; background: var(--raised); border: 1px solid var(--line); border-radius: 8px; color: var(--ink); text-decoration: none; transition: border-color .25s, box-shadow .25s; }
+.profile-group a:hover { border-color: color-mix(in srgb, var(--pz-accent) 45%, var(--line)); box-shadow: 0 8px 30px -20px var(--glow); }
+.profile-group .p-name { font-weight: 600; }
+.profile-group .p-handle { font: 400 .8125rem/1.4 var(--mono); color: var(--pz-accent); justify-self: end; text-align: right; overflow-wrap: anywhere; }
+.profile-group .p-note { grid-column: 1 / -1; color: var(--muted); font-size: .9375rem; }
+.profile-home { color: var(--muted); padding-bottom: 64px; max-width: 60ch; }
+@media (max-width: 720px) { .profile-groups { grid-template-columns: 1fr; } }

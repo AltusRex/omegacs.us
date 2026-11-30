@@ -1,0 +1,15 @@
+# Every profile that belongs to Joseph Landry / AltusRex. One list feeds the /links/ page and the
+# sameAs list in the home page's Person JSON-LD, so add a new profile here and both stay in step.
+# group: the heading it sits under on /links/. sameas: false keeps a link off the JSON-LD list.
+- { group: Building, name: GitHub, handle: AltusRex, url: "https://github.com/AltusRex", note: "Code, tools and the public half of my projects." }
+- { group: Building, name: World Anvil, handle: ~AltusRex, url: "https://www.worldanvil.com/~AltusRex", note: "Where I write and keep my worldbuilding." }
+- { group: Building, name: Terminus, handle: a world in progress, url: "https://www.worldanvil.com/w/terminus-altusrex", note: "The world itself - places, history and the magic that holds it together.", sameas: false }
+- { group: Building, name: CurseForge, handle: altusrex, url: "https://www.curseforge.com/members/altusrex/projects", note: "Mods and add-ons." }
+- { group: Building, name: ToME, handle: altusrex, url: "https://te4.org/users/altusrex", note: "Tales of Maj'Eyal add-ons and profile." }
+- { group: Watching, name: Twitch, handle: altusrex, url: "https://www.twitch.tv/altusrex", note: "Occasional streams of dev work and public playtests." }
+- { group: Watching, name: YouTube, handle: "@altusrex", url: "https://www.youtube.com/@altusrex", note: "Videos and stream archives." }
+- { group: Talking, name: X, handle: "@_OmegaCS", url: "https://x.com/_OmegaCS", note: "Short updates from the build." }
+- { group: Talking, name: LinkedIn, handle: Joseph Landry II, url: "https://www.linkedin.com/in/joseph-landry-ii/", note: "The professional side." }
+- { group: Talking, name: Ko-fi, handle: altusrex, url: "https://ko-fi.com/altusrex", note: "If something I made helped you." }
+- { group: Playing, name: Steam, handle: AltusRex, url: "https://steamcommunity.com/id/AltusRex/", note: "What I'm playing." }
+- { group: Playing, name: FFXIV wiki, handle: User:Altusrex, url: "https://ffxiv.consolegameswiki.com/wiki/User:Altusrex", note: "My page on the Final Fantasy XIV community wiki." }

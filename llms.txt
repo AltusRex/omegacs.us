@@ -28,6 +28,7 @@ Entra ID, Intune, Windows 365, Active Directory, Meraki, firewall migrations, Sh
 ## Site
 - Home: https://omegacs.us/
 - Portfolio (projects, with links to public repos): https://omegacs.us/portfolio/
+- Every AltusRex profile in one list: https://omegacs.us/links/
 - Blog: https://omegacs.us/blog/ (feed: https://omegacs.us/blog/feed.xml)
 - Contact: jlandryii@omegacs.us
 
@@ -42,3 +43,4 @@ Entra ID, Intune, Windows 365, Active Directory, Meraki, firewall migrations, Sh
 - X: https://x.com/_OmegaCS
 - Ko-fi: https://ko-fi.com/altusrex
 - Steam: https://steamcommunity.com/id/AltusRex/
+- Terminus, a world in progress: https://www.worldanvil.com/w/terminus-altusrex

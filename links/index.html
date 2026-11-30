@@ -1,0 +1,35 @@
+---
+layout: default
+nav: links
+title: AltusRex - links
+description: AltusRex is the online name of Joseph Landry II, founder of Omega Creative Systems (OmegaCS). Every AltusRex profile in one list - GitHub, World Anvil, Twitch, YouTube, X, Ko-fi, Steam and more.
+---
+{% assign groups = site.data.profiles | group_by: "group" %}
+<header class="page-head">
+  <span class="kicker">AltusRex</span>
+  <h1>One handle, <em>one home</em></h1>
+  <p>AltusRex is the name I use online. I'm Joseph Landry II, and I run Omega Creative Systems from omegacs.us. These are the other places you'll find me under that name.</p>
+</header>
+
+<div class="profile-groups">
+  {% for g in groups %}
+  <section class="profile-group" aria-labelledby="g-{{ g.name | slugify }}">
+    <h2 id="g-{{ g.name | slugify }}">{{ g.name }}</h2>
+    <ul>
+      {% for p in g.items %}
+      <li><a href="{{ p.url }}" rel="me noopener" target="_blank">
+        <span class="p-name">{{ p.name }}</span>
+        <span class="p-handle">{{ p.handle }}</span>
+        <span class="p-note">{{ p.note }}</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+
+<p class="profile-home">Anything that says AltusRex and isn't on this list probably isn't me. For anything else, <a href="{{ '/' | relative_url }}#contact">get in touch here</a>.</p>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://omegacs.us/links/","url":"{{ page.url | absolute_url }}","name":"AltusRex - links","about":{"@id":"https://omegacs.us/#person"},"mainEntity":{"@type":"Person","@id":"https://omegacs.us/#person","affiliation":{"@id":"https://omegacs.us/#org"},"name":"Joseph Landry II","alternateName":["AltusRex","Joseph Landry"],"url":"https://omegacs.us/","sameAs":[{% for p in site.data.profiles %}{% unless p.sameas == false %}{% unless forloop.first %},{% endunless %}{{ p.url | jsonify }}{% endunless %}{% endfor %}]},"isPartOf":{"@id":"https://omegacs.us/#site"}}
+</script>
