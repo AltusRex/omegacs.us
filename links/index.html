@@ -2,7 +2,7 @@
 layout: default
 nav: links
 title: AltusRex - links
-description: AltusRex is the online name of Joseph Landry II, founder of Omega Creative Systems (OmegaCS). Every AltusRex profile in one list - GitHub, World Anvil, Twitch, YouTube, X, Ko-fi, Steam and more.
+description: AltusRex is Joseph Landry II, a systems builder and worldbuilder in Acadiana, Louisiana, and founder of Omega Creative Systems (OmegaCS). Every AltusRex profile in one list.
 ---
 {% assign groups = site.data.profiles | group_by: "group" %}
 <header class="page-head">
@@ -31,5 +31,5 @@ description: AltusRex is the online name of Joseph Landry II, founder of Omega C
 <p class="profile-home">Anything that says AltusRex and isn't on this list probably isn't me. For anything else, <a href="{{ '/' | relative_url }}#contact">get in touch here</a>.</p>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://omegacs.us/links/","url":"{{ page.url | absolute_url }}","name":"AltusRex - links","about":{"@id":"https://omegacs.us/#person"},"mainEntity":{"@type":"Person","@id":"https://omegacs.us/#person","affiliation":{"@id":"https://omegacs.us/#org"},"name":"Joseph Landry II","alternateName":["AltusRex","Joseph Landry"],"url":"https://omegacs.us/","sameAs":[{% for p in site.data.profiles %}{% unless p.sameas == false %}{% unless forloop.first %},{% endunless %}{{ p.url | jsonify }}{% endunless %}{% endfor %}]},"isPartOf":{"@id":"https://omegacs.us/#site"}}
+{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://omegacs.us/links/","url":"{{ page.url | absolute_url }}","name":"AltusRex - links","about":{"@id":"https://omegacs.us/#person"},"mainEntity":{"@type":"Person","@id":"https://omegacs.us/#person","affiliation":{"@id":"https://omegacs.us/#org"},"name":"Joseph Landry II","alternateName":["AltusRex","Joseph Landry"],"description":"Systems builder and worldbuilder in Acadiana, Louisiana, and founder of Omega Creative Systems (OmegaCS).","homeLocation":{"@type":"Place","name":"Acadiana, Louisiana","address":{"@type":"PostalAddress","addressRegion":"LA","addressCountry":"US"}},"url":"https://omegacs.us/","sameAs":[{% for p in site.data.profiles %}{% unless p.sameas == false %}{% unless forloop.first %},{% endunless %}{{ p.url | jsonify }}{% endunless %}{% endfor %}]},"isPartOf":{"@id":"https://omegacs.us/#site"}}
 </script>
