@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:site_name" content="Omega Creative Systems">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{% if page.title and page.nav != 'home' %}{{ page.title | escape }}{% else %}Joseph Landry · Omega Creative Systems{% endif %}">
+<meta property="og:title" content="{% if page.title and page.nav != 'home' %}{{ page.title | escape }}{% else %}Joseph Landry II (AltusRex) · Omega Creative Systems{% endif %}">
 <meta property="og:description" content="{{ page.description | default: site.description | strip_html | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/assets/og.png' | absolute_url }}">
@@ -17,12 +17,12 @@
 <link rel="icon" href="{{ '/assets/icons/favicon.svg' | relative_url }}" type="image/svg+xml">
 {% if page.nav == 'home' %}<script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Person","@id":"https://omegacs.us/#person","name":"Joseph Landry","alternateName":["Joseph Landry II","AltusRex"],"url":"https://omegacs.us/","jobTitle":"Systems administrator","description":"{{ site.description }}","image":"{{ '/assets/og.png' | absolute_url }}","sameAs":["https://github.com/AltusRex","https://www.linkedin.com/in/joseph-landry-ii/","https://www.twitch.tv/altusrex","https://www.worldanvil.com/~AltusRex","https://te4.org/users/altusrex","https://www.curseforge.com/members/altusrex/projects","https://ffxiv.consolegameswiki.com/wiki/User:Altusrex","https://x.com/_OmegaCS","https://www.youtube.com/@altusrex","https://ko-fi.com/altusrex","https://steamcommunity.com/id/AltusRex/"],"brand":{"@id":"https://omegacs.us/#site"}},
- {"@type":"WebSite","@id":"https://omegacs.us/#site","url":"https://omegacs.us/","name":"Omega Creative Systems","alternateName":"OmegaCS","author":{"@id":"https://omegacs.us/#person"}}
-]}
-</script>{% endif %}
+ {"@type":"Person","@id":"https://omegacs.us/#person","name":"Joseph Landry II","alternateName":["AltusRex","Joseph Landry"],"givenName":"Joseph","familyName":"Landry","honorificSuffix":"II","url":"https://omegacs.us/","jobTitle":"Systems Administrator","description":"Known online under the handle AltusRex. Systems administrator working in AI automation and tooling, ISC2 Certified in Cybersecurity (CC), and technical and creative writer. Based in the Acadiana region of Louisiana. Publishes tools, AI agents and creative work through Omega Creative Systems (OmegaCS), an organization of their own.","hasCredential":{"@type":"EducationalOccupationalCredential","name":"ISC2 Certified in Cybersecurity (CC)","credentialCategory":"certification","recognizedBy":{"@type":"Organization","name":"ISC2","url":"https://www.isc2.org/"}},"homeLocation":{"@type":"Place","name":"Acadiana region of Louisiana","address":{"@type":"PostalAddress","addressRegion":"LA","addressCountry":"US"}},"image":"{{ '/assets/og.png' | absolute_url }}","affiliation":{"@id":"https://omegacs.us/#org"},"subjectOf":{"@id":"https://omegacs.us/links/"},"sameAs":[{% for p in site.data.profiles %}{% unless p.sameas == false %}{% unless forloop.first %},{% endunless %}{{ p.url | jsonify }}{% endunless %}{% endfor %}]},
+ {"@type":"Organization","@id":"https://omegacs.us/#org","name":"Omega Creative Systems","alternateName":"OmegaCS","description":"The organization of Joseph Landry II (known online as AltusRex), founded to publish their tools, AI agents and creative work.","url":"https://omegacs.us/","logo":"{{ '/apple-touch-icon.png' | absolute_url }}","founder":{"@id":"https://omegacs.us/#person"}},
+ {"@type":"WebSite","@id":"https://omegacs.us/#site","url":"https://omegacs.us/","name":"Omega Creative Systems","alternateName":"OmegaCS","publisher":{"@id":"https://omegacs.us/#org"},"author":{"@id":"https://omegacs.us/#person"}}
+]}</script>{% endif %}
 <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
-<title>{% if page.title and page.nav != 'home' %}{{ page.title | escape }} · {% endif %}Joseph Landry · Omega Creative Systems{% if page.nav == 'home' %} (OmegaCS){% endif %}</title>
+<title>{% if page.title and page.nav != 'home' %}{{ page.title | escape }} · {% endif %}Joseph Landry{% if page.nav == 'home' %} II (AltusRex){% endif %} · Omega Creative Systems{% if page.nav == 'home' %} (OmegaCS){% endif %}</title>
 <meta name="description" content="{{ page.description | default: site.description | strip_html | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="alternate" type="application/atom+xml" title="Joseph Landry's blog" href="{{ '/blog/feed.xml' | relative_url }}">
