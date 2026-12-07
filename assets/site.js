@@ -5,7 +5,8 @@
   function toast(m){if(!t)return;t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show');},1600);}
   window.siteToast=toast;
   var tb=document.getElementById('theme-toggle');
-  function current(){var v=root.getAttribute('data-theme');if(v)return v;return matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}
+  /* Dark is the default for everyone; light is only ever the saved or chosen theme. */
+  function current(){var v=root.getAttribute('data-theme');return v==='light'?'light':'dark';}
   if(tb)tb.addEventListener('click',function(){var n=current()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}toast(n==='dark'?'Dark theme':'Light theme');});
   document.querySelectorAll('[data-copy]').forEach(function(cb){
     var em=document.getElementById(cb.getAttribute('data-copy'));if(!em)return;
