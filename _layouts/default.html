@@ -27,14 +27,14 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="alternate" type="application/atom+xml" title="Joseph Landry's blog" href="{{ '/blog/feed.xml' | relative_url }}">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#14101d" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f8f5fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14101d">
 <meta name="pizzazz-recipe" content='{"pz":1,"kit":"my-color-profile","concept":"Wisp Trail","family":"wildcard","dev":{"intensity":"standard","motion":"scroll lighting","interactivity":"margin index, theme toggle, copy email, activity matrix, rule links, section backdrop"},"sig":"glowing waypoint trail","pal":{"pri":"#EFE9F7","sec":"#FFAA4D","tint":"#1C1727","zeb":"#1C1727","mut":"#A79CBB","ftr":"#A79CBB","hair":"#2A2236","acc":"#C6F02A","watch":"#FFAA4D"},"font":{"h":"Archivo","b":"IBM Plex Sans"},"date":"2026-11-17"}'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <script>
-/* Apply a saved theme choice before paint; the system setting decides otherwise. */
+/* Apply a saved theme choice before paint. Dark is the default for everyone;
+   light is only ever the theme someone chose, never what the OS happens to prefer. */
 (function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}document.documentElement.classList.add('js');})();
 </script>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">

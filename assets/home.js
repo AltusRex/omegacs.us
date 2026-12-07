@@ -247,8 +247,11 @@
     A=prev&&k<1?k:1;SCENES[cur](t);A=1;if(k>=1)prev=null;
   }
   function loop(now){if(document.hidden){running=false;return;}if(now-last>=33){last=now;paint(now);}requestAnimationFrame(loop);}
-  function kick(){if(reduce){paint(0);return;}if(!running){running=true;requestAnimationFrame(loop);}}
+  /* No scene in the light twin: the canvas paints a light source, so it stays off. */
+  function kick(){if(document.documentElement.getAttribute('data-theme')==='light')return;if(reduce){paint(0);return;}if(!running){running=true;requestAnimationFrame(loop);}}
   document.addEventListener('visibilitychange',function(){if(!document.hidden)kick();});
+  var themeBtn=document.getElementById('theme-toggle');
+  if(themeBtn)themeBtn.addEventListener('click',function(){setTimeout(kick,60);});
   function sync(){
     var a=document.querySelector('.rail a[aria-current]'),id=a?a.getAttribute('href').slice(1):'hero',scene=SCENES[id]?id:'hero';
     if(scene!==cur){prev=cur;cur=scene;tChange=performance.now();if(reduce)paint(0);}

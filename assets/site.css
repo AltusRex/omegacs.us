@@ -10,20 +10,29 @@
   --glow-size: 10px; --node: 13px; --trail-w: 2px;
   color-scheme: dark;
 }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg: #f8f5fb; --raised: #fffdff; --ink: #1a1424; --muted: #5c5170; --line: #e4dcec;
-    --pz-accent: #4d6b00; --pz-ember: #9c4a00; --pz-lilac: #5b3fb0;
-    --glow: rgba(110, 160, 0, .22); --glow-ember: rgba(156, 74, 0, .14);
-    color-scheme: light;
-  }
-}
+/* Light is the opt-in twin: chosen with the toggle, never inherited from the system.
+   Same palette, no light-source ornament - the glow variables are zeroed, so every
+   halo, node and dot that reads as a light source goes quiet at once. */
 :root[data-theme="light"] {
   --bg: #f8f5fb; --raised: #fffdff; --ink: #1a1424; --muted: #5c5170; --line: #e4dcec;
   --pz-accent: #4d6b00; --pz-ember: #9c4a00; --pz-lilac: #5b3fb0;
-  --glow: rgba(110, 160, 0, .22); --glow-ember: rgba(156, 74, 0, .14);
+  --glow: transparent; --glow-ember: transparent;
+  --glow-size: 0px;
   color-scheme: light;
 }
+
+/* The key phrase keeps the accent as a fill rather than a glow. Ink on the fill
+   colour, which is the profile's accent-fill pairing, not chartreuse as text. */
+:root[data-theme="light"] .hero h1 em,
+:root[data-theme="light"] .page-head h1 em {
+  color: var(--pz-on-fill);
+  text-shadow: none;
+  background: var(--pz-fill);
+  padding: 0 .06em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+:root[data-theme="light"] .hero h1 em::before { display: none; }
 :root[data-intensity="loud"] { --glow-size: 22px; --node: 16px; --trail-w: 3px; }
 
 * { box-sizing: border-box; }
@@ -64,7 +73,6 @@ header.top nav a[aria-current] { color: var(--pz-accent); background: color-mix(
 .icon-btn svg { width: 15px; height: 15px; }
 .theme-btn .sun { display: none; }
 :root[data-theme="light"] .theme-btn .sun { display: block; } :root[data-theme="light"] .theme-btn .moon { display: none; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .theme-btn .sun { display: block; } :root:not([data-theme="dark"]) .theme-btn .moon { display: none; } }
 html:not(.js) .theme-btn { display: none; }
 
 /* hero */
@@ -201,8 +209,7 @@ footer .gem { color: var(--pz-ember); }
 
 /* background layer: one faint full-page canvas whose scene follows the section */
 .backdrop { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: .13; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .backdrop { opacity: .11; } }
-:root[data-theme="light"] .backdrop { opacity: .11; }
+:root[data-theme="light"] .backdrop { display: none; }
 html:not(.js) .backdrop { display: none; }
 
 @media (max-width: 960px) {
